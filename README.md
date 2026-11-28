@@ -31,7 +31,7 @@ Explanations: https://rosmaryn.app/chiffres/ · Also on [Hugging Face](https://h
 
 Archived on Zenodo: [doi:10.5281/zenodo.24500575](https://doi.org/10.5281/zenodo.24500575)
 
-Page: https://library.rosmaryn.app/concordance/anges-et-demons/ · Wikidata: [Q142273461](https://www.wikidata.org/wiki/Q142273461)
+Page: https://library.rosmaryn.app/concordance/anges-et-demons/ · Also on [Hugging Face](https://huggingface.co/datasets/Rosmaryn/angels-and-demons-enoch-solomon-goetia). Wikidata: [Q142273461](https://www.wikidata.org/wiki/Q142273461)
 
 ### Wikipedia pageviews of esoteric topics, 2016-2026
 `data/wikipedia-consultations-sujets-esoteriques-2016-2026.csv`
