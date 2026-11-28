@@ -40,7 +40,7 @@ Monthly pageviews (human readers, automated traffic excluded) of the Wikipedia a
 
 Columns: `wikidata`, `sujet` (English topic title), `langue` (language edition), `article`, `mois` (year-month), `vues` (views).
 
-Archived on Figshare: [doi:10.6084/m9.figshare.35106571](https://doi.org/10.6084/m9.figshare.35106571)
+Archived on Figshare: [doi:10.6084/m9.figshare.35106571](https://doi.org/10.6084/m9.figshare.35106571) · Also on [Hugging Face](https://huggingface.co/datasets/Rosmaryn/wikipedia-pageviews-esoteric-topics-2016-2026). Wikidata: [Q142322602](https://www.wikidata.org/wiki/Q142322602).
 
 ### I Ching bibliography
 `data/yi-king-bibliographie.csv`
@@ -49,7 +49,7 @@ Archived on Figshare: [doi:10.6084/m9.figshare.35106571](https://doi.org/10.6084
 
 Columns: `identifiant`, `titre` (title), `auteur` (author or translator), `annee` (year, empty when unknown), `langue` (language), `type`, `isbn`, `page` (book page on Rosmaryn Library).
 
-Archived on Mendeley Data: [doi:10.17632/49n73rk8wx.1](https://doi.org/10.17632/49n73rk8wx.1)
+Archived on Mendeley Data: [doi:10.17632/49n73rk8wx.1](https://doi.org/10.17632/49n73rk8wx.1) · Wikidata: [Q142322606](https://www.wikidata.org/wiki/Q142322606).
 
 ### Planetary correspondences in Agrippa (1651)
 `data/agrippa-correspondances-planetaires.csv`
@@ -58,7 +58,7 @@ Archived on Mendeley Data: [doi:10.17632/49n73rk8wx.1](https://doi.org/10.17632/
 
 Columns: `planete_en`, `planete_fr`, `chapitre` (chapter of Book I), `categorie_en`, `categorie_fr`, `graphie_transcription` (word as printed in 1651), `nom_anglais_moderne` (modern English name), `extrait` (exact passage).
 
-Archived on Zenodo: [doi:10.5281/zenodo.24517534](https://doi.org/10.5281/zenodo.24517534)
+Archived on Zenodo: [doi:10.5281/zenodo.24517534](https://doi.org/10.5281/zenodo.24517534) · Wikidata: [Q142322610](https://www.wikidata.org/wiki/Q142322610).
 
 ## Use from JavaScript
 
