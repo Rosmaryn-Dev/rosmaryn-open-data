@@ -1,7 +1,7 @@
 {
   "name": "rosmaryn-open-data",
-  "version": "1.0.2",
-  "description": "Open datasets by Rosmaryn (CC BY 4.0): Human Design and astrology frequencies in 100,000 births, 3,298 public domain esoteric books, angels and demons concordance, I Ching bibliography, Agrippa's planetary correspondences, Wikipedia pageviews of esoteric topics.",
+  "version": "1.0.3",
+  "description": "Open datasets by Rosmaryn (CC BY 4.0): Human Design and astrology frequencies in 100,000 births, 7,026 public domain esoteric books, angels and demons concordance, I Ching bibliography, Agrippa's planetary correspondences, Wikipedia pageviews of esoteric topics.",
   "main": "index.js",
   "types": "index.d.ts",
   "files": [
